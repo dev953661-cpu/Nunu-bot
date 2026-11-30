@@ -87,9 +87,21 @@ async def kick(interaction: discord.Interaction, user: discord.Member, reason: s
     await user.kick(reason=reason)
     await interaction.response.send_message(f"{user.mention} got kicked! Bye bye 👋")
 
-@bot.tree.command(name="help", description="See all commands")
-async def help_cmd(interaction: discord.Interaction):
-    await interaction.response.send_message("**NUNU COMMANDS 🔥**\n`/hi` `/ping` `/hello` `/roast` `/joke`\n`/userinfo` `/avatar` `/serverinfo`\n`/clear` `/kick`\nJust type `/` and NUNU will show up!")
+@bot.tree.command(name="help", description="Show all NUNU commands")
+async def help_command(interaction: discord.Interaction):
+    await interaction.response.send_message(
+        "**NUNU Commands 😎**\n"
+        "/hi - Say Hi\n"
+        "/hello - Say Hello\n"
+        "/ping - Check Ping\n"
+        "/roast - Roast Someone\n"
+        "/joke - Tell a Joke\n"
+        "/userinfo - Show User Info\n"
+        "/goodnight - Say Good Night\n"
+        "/goodmorning - Say Good Morning\n"
+        "/howareyou - Ask How Are You\n"
+        "/nandini - About Nandini"
+    )
 @bot.tree.command(name="goodnight", description="Say goodnight to NUNU")
 async def goodnight(interaction: discord.Interaction):
     await interaction.response.send_message("Eh good night 😴")

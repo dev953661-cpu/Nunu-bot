@@ -90,8 +90,6 @@ async def kick(interaction: discord.Interaction, user: discord.Member, reason: s
 @bot.tree.command(name="help", description="See all commands")
 async def help_cmd(interaction: discord.Interaction):
     await interaction.response.send_message("**NUNU COMMANDS 🔥**\n`/hi` `/ping` `/hello` `/roast` `/joke`\n`/userinfo` `/avatar` `/serverinfo`\n`/clear` `/kick`\nJust type `/` and NUNU will show up!")
-
-bot.run(os.getenv("TOKEN"))
 @bot.tree.command(name="goodnight", description="Say goodnight to NUNU")
 async def goodnight(interaction: discord.Interaction):
     await interaction.response.send_message("Eh good night 😴")
@@ -107,3 +105,5 @@ async def howareyou(interaction: discord.Interaction):
 @bot.tree.command(name="nandini", description="Ask about Nandini")
 async def nandini(interaction: discord.Interaction):
     await interaction.response.send_message("she's mine 😑😑")
+bot.run(os.getenv("TOKEN"))
+

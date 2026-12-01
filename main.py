@@ -34,4 +34,11 @@ level_db = {} # user_id : level
 last_msg_time = {} # user_id : time (anti-spam)
 
 def get_level(xp):
-    # Level 1 = 0-99 XP, Level 2 = 100-299, Level 3 = 300-599
+    level = 1
+    total_needed = 0
+    while True:
+        need = 100 * level
+        if xp < total_needed + need:
+            return level, total_needed + need
+        total_needed += need
+        level += 1

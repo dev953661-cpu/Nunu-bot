@@ -129,6 +129,5 @@ async def on_message(message):
             if key in msg:
                 await message.channel.send(ans)
                 return
-        await message.channel.send("**
-
+             await message.channel.send("NUNU Economics - !eco elasticity likh!")
 
